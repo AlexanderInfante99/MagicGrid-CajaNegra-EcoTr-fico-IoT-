@@ -1,8 +1,7 @@
 ﻿ID,Actor_principal,Caso_de_uso,Objetivo,Necesidades_relacionadas,Estado
-UC-01,Analista / Operador,Consultar condiciones integradas de una intersección,Revisar variables ambientales y flujo vehicular por zona y periodo.,NEED-01; NEED-07,Ejemplo completo
-UC-02,Operador,Gestionar alerta por superación de umbral ambiental,Recibir y consultar alerta local ante superación de umbral definido.,NEED-02,Ejemplo completo
-UC-03,Analista,Consultar históricos y tendencias,Analizar y comparar registros históricos por zona y periodo.,NEED-03; NEED-07,Completar escenario
-UC-04,Ciudadano/conductor,Consultar información pública de condiciones ambientales y de tránsito,Consultar información pertinente y comprensible disponible para el público.,NEED-04,Completar escenario; política pendiente
-UC-05,Personal técnico,Gestionar continuidad y sincronización,Verificar conservación temporal y sincronización tras recuperar conectividad.,NEED-05,Completar escenario
-UC-06,Administrador autorizado,Revisar calidad y estado de la información,"Identificar registros incompletos, inválidos o atrasados.",NEED-06,Completar escenario
-UC-07,Gerencia,Consultar indicadores agregados para gestión,Consultar indicadores para apoyar decisiones de movilidad y ambiente.,NEED-07,Opcional; justificar
+UC-01,Analista de movilidad/ambiente,Consultar condiciones integradas de una intersección,Revisar variables ambientales y flujo vehicular integrados por zona y periodo.,NEED-01; NEED-07,Ejemplo completo
+UC-02,Operador del centro de control,Gestionar alerta por superación de umbral ambiental,Recibir y consultar alerta local en menos de 500 ms ante superación de umbral definido.,NEED-02,Ejemplo completo
+UC-03,Analista de movilidad/ambiente,Consultar históricos y tendencias,Recuperar y comparar series históricas integradas por zona y periodo identificando vacíos.,NEED-03; NEED-07; NEED-08; NEED-09,Escenario completo
+UC-04,Ciudadano/conductor,Consultar información pública de condiciones ambientales y de tránsito,Acceder a información comprensible y autorizada sobre condiciones ambientales y congestión vial.,NEED-04,Escenario completo; política pendiente
+UC-05,Personal técnico de operación y mantenimiento,Gestionar continuidad y sincronización,Asegurar la conservación local de al menos 50 lecturas y su sincronización tras cortes de red.,NEED-05; NEED-10,Escenario completo; unidad por validar
+UC-06,Administrador del sistema,Revisar calidad y estado de la información,"Supervisar e identificar registros válidos, incompletos, inválidos o atrasados por zona.",NEED-06; NEED-05,Escenario completo; reglas por definir
