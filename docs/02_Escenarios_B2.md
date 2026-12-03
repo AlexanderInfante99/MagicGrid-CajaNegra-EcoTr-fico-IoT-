@@ -19,8 +19,8 @@ Los dos primeros escenarios son ejemplos completos. Los demás se dejan como gu�
 - **Alternativas:** si hay datos parciales, se presentan con indicación explícita de vacíos; si falta periodo, se solicita o aplica uno acordado.
 - **Excepciones:** zona fuera del ámbito; ausencia de registros; fallo temporal de consulta.
 - **Postcondición:** información disponible presentada sin alterar mediciones ni inventar datos.
-- **Necesidad:** NEED-01.
-- **Flujos:** FL-01 y FL-03 (ver catálogo).
+- **Necesidad:** NEED-01 y NEED-07.
+- **Flujos:** FL-01, FL-03 y FL-04 (ver catálogo).
 - **MoE:** MOE-02, MOE-04 y MOE-05, según se concreten.
 - **Criterios de aceptación:** consulta identifica zona y periodo; presenta variable/unidad/tiempo; diferencia dato ausente de dato medido.
 
@@ -72,7 +72,7 @@ Los dos primeros escenarios son ejemplos completos. Los demás se dejan como gu�
   - **E3 (Fallo en la recuperación histórica):** el SoI comunica la indisponibilidad temporal sin mostrar resultados parciales como completos.
 - **Postcondiciones:** las series históricas y comparativas quedan desplegadas con trazabilidad temporal/espacial y transparencia sobre vacíos; los datos almacenados permanecen inalterados.
 - **Necesidades B1 relacionadas:** NEED-03, NEED-07, NEED-09 (y preparación de datos consistente con NEED-08).
-- **Flujos B3 relacionados:** FL-01 y FL-03.
+- **Flujos B3 relacionados:** FL-01, FL-03, FL-10 y FL-12 (y habilita series para FL-08).
 - **MoE B4 relacionadas:** MOE-04, MOE-05 y MOE-06.
 - **Supuestos/asuntos por validar:** alcance territorial definitivo de intersecciones piloto; granularidad temporal de agregación histórica; formato y permisos de exportación para autoridades externas.
 - **Criterios de aceptación:** permite filtrar y comparar al menos dos periodos o zonas; mantiene unidades y referencias temporales consistentes; identifica explícitamente intervalos sin cobertura.
@@ -100,7 +100,7 @@ Los dos primeros escenarios son ejemplos completos. Los demás se dejan como gu�
   - **E2 (Zona sin cobertura o datos inválidos):** el SoI informa que no hay información pública disponible para ese tramo en ese momento.
 - **Postcondiciones:** el ciudadano/conductor dispone de información comprensible y contextualizada conforme a las reglas de publicación vigentes, sin exponer datos operativos sensibles ni predicciones no comprometidas en primera fase.
 - **Necesidades B1 relacionadas:** NEED-04.
-- **Flujos B3 relacionados:** FL-01 (Entorno físico → SoI) y FL-05 (SoI → Ciudadano/conductor).
+- **Flujos B3 relacionados:** FL-01 y FL-05.
 - **MoE B4 relacionadas:** MOE-02 y MOE-05.
 - **Supuestos/asuntos por validar:** política de acceso y publicación de datos para ciudadanía (qué variables se muestran crudas o categorizadas); canales públicos autorizados; criterio de restricción por privacidad/seguridad operativa.
 - **Criterios de aceptación:** muestra solo información autorizada como pública; incluye marca temporal de vigencia; diferencia claramente entre condición normal, alerta vigente e información no disponible.
@@ -129,8 +129,8 @@ Los dos primeros escenarios son ejemplos completos. Los demás se dejan como gu�
   - **E2 (Pérdida de energía o degradación de autonomía en campo):** el SoI registra la interrupción de operación para su diagnóstico por mantenimiento.
 - **Postcondiciones:** las lecturas retenidas durante el corte quedan sincronizadas con su referencia temporal original y el personal técnico dispone de evidencia del estado de continuidad.
 - **Necesidades B1 relacionadas:** NEED-05 y NEED-10 (y soporta integridad histórica de NEED-03 y NEED-08).
-- **Flujos B3 relacionados:** FL-01 (Entorno físico → SoI), FL-06 (Infraestructura de conectividad ↔ SoI) y FL-07 (Personal técnico ↔ SoI).
-- **MoE B4 relacionadas:** MOE-03 y MOE-04.
+- **Flujos B3 relacionados:** FL-01, FL-06, FL-07, FL-09 y FL-13 (soporta preparación de FL-08).
+- **MoE B4 relacionadas:** MOE-03, MOE-04, MOE-06 y MOE-07.
 - **Supuestos/asuntos por validar:** definición exacta de la unidad de “50 lecturas” (por variable, por nodo o por registro multivariable completo); mecanismo y evidencia formal de sincronización tras recuperar conectividad; política de sobrescritura ante cortes extensos.
 - **Criterios de aceptación:** ante corte de red, conserva al menos 50 lecturas sin detener la observación ni las alertas locales; al reconectar, sincroniza los registros pendientes manteniendo sus marcas temporales originales y reporta el estado al personal técnico.
 
@@ -156,8 +156,8 @@ Los dos primeros escenarios son ejemplos completos. Los demás se dejan como gu�
   - **E2 (Reglas de validación aún no definidas para una variable):** el SoI etiqueta el registro como pendiente de validación según corresponda.
 - **Postcondiciones:** el estado de calidad y disponibilidad de los datos queda auditado y visible para los actores autorizados, evitando el uso de mediciones inválidas en alertas o análisis.
 - **Necesidades B1 relacionadas:** NEED-06 y NEED-05 (y soporta confiabilidad para NEED-01, NEED-03 y NEED-08).
-- **Flujos B3 relacionados:** FL-01 (Entorno físico → SoI) y FL-07 (Personal técnico ↔ SoI).
-- **MoE B4 relacionadas:** MOE-02 y MOE-04.
+- **Flujos B3 relacionados:** FL-01, FL-07 y FL-11.
+- **MoE B4 relacionadas:** MOE-02, MOE-04 y MOE-06.
 - **Supuestos/asuntos por validar:** reglas explícitas de validación de mediciones y tratamiento de datos inválidos (rangos físicos admisibles, detección de valores congelados o atípicos); roles exactos entre administrador y personal técnico.
 - **Criterios de aceptación:** distingue explícitamente datos válidos, inválidos, incompletos y atrasados; calcula la proporción de registros válidos por zona y periodo; impide que datos inválidos disparen alertas confirmadas.
 

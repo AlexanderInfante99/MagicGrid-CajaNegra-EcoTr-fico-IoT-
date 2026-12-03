@@ -1,9 +1,11 @@
 ﻿Necesidad,Caso_de_uso,Flujos_contexto,MoE,Justificacion_o_brecha
-NEED-01,UC-01,FL-01; FL-03; FL-04,MOE-02; MOE-04,Integración y oportunidad de información.
-NEED-02,UC-02,FL-01; FL-02,MOE-01,Alerta local en menos de 500 ms.
-NEED-03,UC-03,FL-03; FL-04,MOE-04; MOE-06,Históricos y tendencias.
-NEED-04,UC-04,FL-05,MOE-05,Sujeto a política de publicación.
-NEED-05,UC-05,FL-06; FL-07,MOE-03,Definir unidad de 50 lecturas.
-NEED-06,UC-06,FL-07; FL-03,MOE-04,Reglas de calidad pendientes.
-NEED-07,UC-01; UC-03; UC-07,FL-03; FL-04,MOE-04; MOE-05,Comparación de zonas e indicadores.
-NEED-08,UC-05; UC-06,FL-08; FL-07,MOE-06,Preparación futura; no implica IA en primera fase.
+NEED-01,UC-01,FL-01; FL-03; FL-04,MOE-02; MOE-04; MOE-05,Integración y oportunidad de información; falta definir política de acceso autorizado.
+NEED-02,UC-02,FL-01; FL-02,MOE-01,Alerta local en menos de 500 ms; canal de notificación remota al operador por precisar.
+NEED-03,UC-03,FL-01; FL-03; FL-10,MOE-04; MOE-05; MOE-06,Históricos y tendencias; granularidad de agregación temporal y metadatos de calidad por precisar.
+NEED-04,UC-04,FL-01; FL-05,MOE-02; MOE-05,Brecha de gobernanza: sujeto a definición de política de publicación pública y nivel de agregación ciudadana.
+NEED-05,UC-05; UC-06,FL-06; FL-07; FL-09; FL-13,MOE-03; MOE-04; MOE-07,Brecha de especificación: unidad exacta de 50 lecturas y evidencia de sincronización pendientes de validar.
+NEED-06,UC-06,FL-01; FL-07; FL-11,MOE-02; MOE-04,Brecha de especificación: reglas de validación de mediciones y tratamiento de datos inválidos por definir.
+NEED-07,UC-01; UC-03,FL-03; FL-10; FL-12,MOE-04; MOE-05,Brecha parcial: umbral operacional de mala calidad del aire pendiente; no se incluyó UC-07 específico para Gerencia (cubierto mediante UC-01 y UC-03).
+NEED-08,UC-03; UC-05; UC-06,FL-08,MOE-06,Actor futuro: preparación estructural e histórica en primera fase; interfaz FL-08 por definir (no implica IA en fase 1).
+NEED-09,UC-03,FL-03; FL-12,MOE-04; MOE-05,Brecha de validación: necesidad pendiente de validación con autoridades; alcance y formato de reportes externos por confirmar.
+NEED-10,UC-05,FL-06; FL-09,MOE-03,Sistema externo de conectividad: intercambio de tramas diferidas y confirmaciones (ACK) trazado; protocolo técnico diferido a Caja Blanca.
